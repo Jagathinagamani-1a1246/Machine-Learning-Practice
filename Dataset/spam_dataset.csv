@@ -1,0 +1,31 @@
+Email_ID,Email_Message,Suspicious_Link,Promotional_Words,Label
+1,College exam timetable released,0,0,Not Spam
+2,Win free money now,1,1,Spam
+3,Project submission reminder,0,0,Not Spam
+4,Claim your free prize today,1,1,Spam
+5,Meeting scheduled for tomorrow,0,0,Not Spam
+6,You won a lottery prize,1,1,Spam
+7,Assignment deadline reminder,0,0,Not Spam
+8,Get a free gift now,1,1,Spam
+9,Your attendance report is ready,0,0,Not Spam
+10,Click here to win cash,1,1,Spam
+11,College holiday announcement,0,0,Not Spam
+12,Exclusive offer claim now,1,1,Spam
+13,Your exam results are available,0,0,Not Spam
+14,Free shopping voucher waiting,1,1,Spam
+15,Class schedule updated,0,0,Not Spam
+16,Earn money from home today,1,1,Spam
+17,Faculty meeting postponed,0,0,Not Spam
+18,Congratulations you are a winner,1,1,Spam
+19,Submit your lab record tomorrow,0,0,Not Spam
+20,Limited time free reward,1,1,Spam
+21,Library will remain closed today,0,0,Not Spam
+22,Claim your cash bonus now,1,1,Spam
+23,Internal marks uploaded,0,0,Not Spam
+24,You have received a free coupon,1,1,Spam
+25,Seminar starts at ten AM,0,0,Not Spam
+26,Urgent click to claim your gift,1,1,Spam
+27,Your project review is tomorrow,0,0,Not Spam
+28,Get rich quickly with this offer,1,1,Spam
+29,College bus timing changed,0,0,Not Spam
+30,Free prize waiting click now,1,1,Spam
